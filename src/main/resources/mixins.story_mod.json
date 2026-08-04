@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.pochemuchka.story_mod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ReactorcountProcedureMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
